@@ -1,1 +1,3 @@
 primeiros passos para aprender como usar o github actions
+
+aprendendo a realizar o workflow de acordo com o git actions.
